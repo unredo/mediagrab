@@ -1,0 +1,12 @@
+test/*.ts
+test/*.m3u8
+grab
+
+*.test
+*.out
+out.ts
+coverage.*
+*.coverprofile
+profile.cov
+
+.DS_Store
